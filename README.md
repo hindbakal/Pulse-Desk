@@ -76,6 +76,6 @@ Projet de portfolio : lecteurs simulés et personnes fictives.
 
 ## Author
 
-**Hind Bakal**, web and mobile application developer · [hindbakal.github.io](https://hindbakal.github.io) · [GitHub](https://github.com/hindbakal) · [LinkedIn](https://www.linkedin.com/in/hind-bakal-42222158)
+**Hind Bakal**, web and mobile application developer · [hindbakal.github.io](https://hindbakal.github.io) · [GitHub](https://github.com/hindbakal) · [LinkedIn](https://www.linkedin.com/in/hind-bakal-266a9b303)
 
 Licensed under the [MIT License](LICENSE).
